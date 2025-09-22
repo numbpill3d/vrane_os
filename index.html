@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoidRane - Dwelling in Digital Ash</title>
+  <style>
+    /* CORE AESTHETICS - the essence of the void */
+    :root {
+      --ash-gray: #696969;
+      --void-dark: #222222;
+      --ghost-white: #f8f8ff;
+      --faded-memory: #a9a9a9;
+      --glowing-edge: #32CD32;
+      --ancient-glow: #7b68ee;
+      --win98-border: #c0c0c0;
+      --win98-shadow: #808080;
+      --win98-highlight: #ffffff;
+      --sesh-purple: #5d3fd3;
+      --pastel-gloom: #98d2c1;
+      --night-rain: #2b4162;
+      --memory-pink: #ffadad;
+      --digital-pulse: #00ffff;
+    }
+
+    @font-face {
+      font-family: 'MS-Sans';
+      src: url('https://cdn.glitch.me/605e2a51-d45f-4d87-a285-9410ad350515/MS-Sans-Serif.ttf?v=1618209420196') format('truetype');
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'MS-Sans', 'Courier New', monospace;
+      cursor: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QA/wD/AP+gvaeTAAAAB3RJTUUH5wMEABcOgcdsPwAAA/xJREFUWMPtlluIlVUUx3/7O98559sxmXHUJsVSS7Q0KoIIKylTwyiiKKKbFJlR9GAUlBb1UD1FREaWERUVZT5UVChBSUlgZmqlFIxJTJpNk+OoM+ecb+//Ptyz95wZx2k0eiv2y97fWnut/1r/vfY+sI997KOyuJ/TdlGnxCHxZOVIEq8nHD2NJylLKFkWC7hfEvzwWIOZS7i4RZKzl7ZSbkrUlqAkiT+BfuBfYA0wB+gEtgNXA28Aq4EIeQQ4GzgdeAO4EngM+BboBGqANuA0IA+cBHQDq4ABFcGcIrBR5KUB2fCNyPVFkXdEpEtE7hGR2eeIvL5JZNtOkREReVFEZoq0XiTyykcidxdF1hZFVjWKrBeRuSLCCcUWjitK8tNm0j2xZLU19Ixu4H3gLmCkD94CqmqhrQ2wBnKgE7gEeAPndOBTYAPwOLAcOAd4xIUxUZ6oTBLnwBHAIuBDYG0nrOpO2HFYQvsBqU99iXQNdAJvAh2kGbgROA74YSNS/wO4cxJOqFiE54rIFBFZJCLviEhtq8gckcIJIhOO1Kc2IiaXiWwriWwWkTJQBnaNwofPQ3nP8L5EOADnrLWICAb5zsRcZQyUmFlxDDgNCiA3APD7APQ9C4WfwJXw6R+gMJmcjBERkpPNkFtLTzQvigbXhEHuWFKWkKQJcYw1xhiN9ySOndO0HoCGJqibDrlmyE8Fm4JpBu5PaRKVYwwFnFa0jnW9wztfyE2Z8+KM5oU9VU2rA2NI0hRjTOysdcYYkyRJbIwhrQG1TRBNAaWgHRABv0ZVAaACUfuHkh7WNPpKNVwRv7U+v4T59YsHZ7b8tDgvSWSS1LMm0SRJdJqm1imKdVCeBXYuOA+0gfcjVYQoCGLnw0qMpDhZ9e3jc3seP72v/+R3Dv92Zvb1Xad2HD62aSh3vNrpQyh2ihhOkdMbS/zOcr/RHtKxoL93+vbRvYmIpMa4PNqXGnJprPNiNJoqA5R2wzaAA4KKMW4MQIQZedvYw6T4fPXu7m39Q/HGQxpm5JYNF6/ZWZy3NNdSXG/qC3tM1hWCkrFZLEkxFhExRhMlKZKUJPHqJBr0XltbDPxhwZXB1QFlkDx4RbwPSSVJVQZB7Bx3Dw0MXFvq+/aWsZH1bT0DB57aWF9Yt39+zcZ9wwM1uY3GiVXOWgVoItqkkjmrHXITKgOPBDcMtALuBa4N7yfAvZPkGEQkCQOb5Bs6Btr7h7ZlTpLo1oOaS1vymrE4Y8a3qVZcljqtzbnUGz+sKBfCcaUinB04GxgCngU+AV5mtwFV9RoHQYxSbszmGtvSzGVOjLXWGGOMiJMkSayIfqmU7AzzQ6SfDdT9B/ZdQAtwM7Dofy7nMuDRSd993n3se6jENlQMAAAAAElFTkSuQmCC'), auto;
+    }
+
+    body {
+      background-color: var(--void-dark);
+      color: var(--ghost-white);
+      margin: 0;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ANIMATED BACKGROUND - the heartbeat of digital melancholy */
+    .animated-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      opacity: 0.2;
+      pointer-events: none;
+    }
+
+    .matrix-rain {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .noise-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiDAAAAUVBMVEWFhYWDg4N3d3dtbW17e3t1dXWBgYGHh4d5eXlzc3OLi4ubm5uVlZWPj4+NjY19fX2JiYl/f39ra2uRkZGZmZlpaWmXl5dvb29xcXGTk5NnZ2c8TV1mAAAAG3RSTlNAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEAvEOwtAAAFVklEQVR4XpWWB67c2BUFb3g557T/hRo9/WUMZHlgr4Bg8Z4qQgQJlHI4A8SzFVrapvmTF9O7dmYRFZ60YiBhJRCgh1FYhiLAmdvX0CzTOpNE77ME0Zty/nWWzchDtiqrmQDeuv3powQ5ta2eN0FY0InkqDD73lT9c9lEzwUNqgFHs9VQce3TVClFCQrSTfOiYkVJQBmpbq2L6iZavPnAPcoU0dSw0SUTqz/GtrGuXfbyyBniKykOWQWGqwwMA7QiYAxi+IlPdqo+hYHnUt5ZPfnsHJyNiDtnpJyayNBkF6cWoYGAMY92U2hXHF/C1M8uP/ZtYdiuj26UdAdQQSXQErwSOMzt/XWRWAz5GuSBIkwG1H3FabJ2OsUOUhGC6tK4EMtJO0ttC6IBD3kM0ve0tJwMdSfjZo+EEISaeTr9P3wYrGjXqyC1krcKdhMpxEnt5JetoulscpyzhXN5FRpuPHvbeQaKxFAEB6EN+cYN6xD7RYGpXpNndMmZgM5Dcs3YSNFDHUo2LGfZuukSWyUYirJAdYbF3MfqEKmjM+I2EfhA94iG3L7uKrR+GdWD73ydlIB+6hgref1QTlmgmbM3/LeX5GI1Ux1RWpgxpLuZ2+I+IjzZ8wqE4nilvQdkUdfhzI5QDWy+kw5Wgg2pGpeEVeCCA7b85BO3F9DzxB3cdqvBzWcmzbyMiqhzuYqtHRVG2y4x+KOlnyqla8AoWWpuBoYRxzXrfKuILl6SfiWCbjxoZJUaCBj1CjH7GIaDbc9kqBY3W/Rgjda1iqQcOJu2WW+76pZC9QG7M00dffe9hNnseupFL53r8F7YHSwJWUKP2q+k7RdsxyOB11n0xtOvnW4irMMFNV4H0uqwS5ExsmP9AxbDTc9JwgneAT5vTiUSm1E7BSflSt3bfa1tv8Di3R8n3Af7MNWzs49hmauE2wP+ttrq+AsWpFG2awvsuOqbipWHgtuvuaAE+A1Z/7gC9hesnr+7wqCwG8c5yAg3AL1fm8T9AZtp/bbJGwl1pNrE7RuOX7PeMRUERVaPpEs+yqeoSmuOlokqw49pgomjLeh7icHNlG19yjs6XXOMedYm5xH2YxpV2tc0Ro2jJfxC50ApuxGob7lMsxfTbeUv07TyYxpeLucEH1gNd4IKH2LAg5TdVhlCafZvpskfncCfx8pOhJzd76bJWeYFnFciwcYfubRc12Ip/ppIhA1/mSZ/RxjFDrJC5xifFjJpY2Xl5zXdguFqYyTR1zSp1Y9p+tktDYYSNflcxI0iyO4TPBdlRcpeqjK/piF5bklq77VSEaA+z8qmJTFzIWiitbnzR794USKBUaT0NTEsVjZqLaFVqJoPN9ODG70IPbfBHKK+/q/AWR0tJzYHRULOa4MP+W/HfGadZUbfw177G7j/OGbIs8TahLyynl4X4RinF793Oz+BU0saXtUHrVBFT/DnA3ctNPoGbs4hRIjTok8i+algT1lTHi4SxFvONKNrgQFAq2/gFnWMXgwffgYMJpiKYkmW3tTg3ZQ9Jq+f8XN+A5eeUKHWvJWJ2sgJ1Sop+wwhqFVijqWaJhwtD8MNlSBeWNNWTa5Z5kPZw5+LbVT99wqTdx29lMUH4OIG/D86ruKEauBjvH5xy6um/Sfj7ei6UUVk4AIl3MyD4MSSTOFgSwsH/QJWaQ5as7ZcmgBZkzjjU1UrQ74ci1gWBCSGHtuV1H2mhSnO3Wp/3fEV5a+4wz//6qy8JxjZsmxxy5+4w9CDNJY09T072iKG0EnOS0arEYgXqYnXcYHwjTtUNAcMelOd4xpkoqiTYICWFq0JSiPfPDQdnt+4/wuqcXY47QILbgAAAABJRU5ErkJggg==');
+      animation: noise 0.5s steps(10) infinite;
+      opacity: 0.1;
+    }
+
+    @keyframes noise {
+      0%, 100% { transform: translate(0, 0); }
+      10% { transform: translate(-1%, -1%); }
+      20% { transform: translate(1%, 1%); }
+      30% { transform: translate(1%, -1%); }
+      40% { transform: translate(-1%, 1%); }
+      50% { transform: translate(0%, 0%); }
+      60% { transform: translate(1%, 0%); }
+      70% { transform: translate(0%, 1%); }
+      80% { transform: translate(-1%, 0%); }
+      90% { transform: translate(0%, -1%); }
+    }
+
+    .grid-backdrop {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        linear-gradient(0deg, transparent 24%, 
+          rgba(105, 105, 105, .05) 25%, 
+          rgba(105, 105, 105, .05) 26%, transparent 27%, transparent 74%, 
+          rgba(105, 105, 105, .05) 75%, 
+          rgba(105, 105, 105, .05) 76%, transparent 77%, transparent),
+        linear-gradient(90deg, transparent 24%, 
+          rgba(105, 105, 105, .05) 25%, 
+          rgba(105, 105, 105, .05) 26%, transparent 27%, transparent 74%, 
+          rgba(105, 105, 105, .05) 75%, 
+          rgba(105, 105, 105, .05) 76%, transparent 77%, transparent);
+      background-size: 50px 50px;
+      animation: gridDrift 30s linear infinite;
+    }
+
+    @keyframes gridDrift {
+      0% { background-position: 0 0; }
+      100% { background-position: 50px 50px; }
+    }
+
+    .floating-particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .particle {
+      position: absolute;
+      background: var(--ghost-white);
+      border-radius: 50%;
+      opacity: 0.3;
+      animation: float-particle linear infinite;
+    }
+
+    @keyframes float-particle {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.3; }
+      90% { opacity: 0.3; }
+      100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* COMMON WINDOW STYLING - memories encased in pixels */
+    .win98-window {
+      background: var(--win98-border);
+      border: 2px solid;
+      border-color: var(--win98-highlight) var(--win98-shadow) var(--win98-shadow) var(--win98-highlight);
+      box-shadow: 1px 1px 0 1px black;
+      margin-bottom: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .win98-window::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 50%);
+      pointer-events: none;
+    }
+
+    .win98-window:hover {
+      transform: translateY(-2px);
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    }
+
+    .win98-title {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: white;
+      font-weight: bold;
+      padding: 3px 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .win98-title .close {
+      width: 16px;
+      height: 16px;
+      background: var(--win98-border);
+      color: black;
+      text-align: center;
+      line-height: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .win98-title .close:hover {
+      background: #ff5555;
+      color: white;
+    }
+
+    .win98-content {
+      padding: 8px;
+      background-color: var(--win98-border);
+      color: black;
+    }
+
+    /* LOADING SCREEN - the threshold between realities */
+    #loading-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: var(--void-dark);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .loading-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(circle at center, transparent 0%, var(--void-dark) 70%),
+        linear-gradient(0deg, var(--void-dark) 0%, transparent 100%);
+      z-index: -1;
+    }
+
+    .loading-grid {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        linear-gradient(0deg, transparent 24%, 
+          rgba(105, 105, 105, .2) 25%, 
+          rgba(105, 105, 105, .2) 26%, transparent 27%, transparent 74%, 
+          rgba(105, 105, 105, .2) 75%, 
+          rgba(105, 105, 105, .2) 76%, transparent 77%, transparent),
+        linear-gradient(90deg, transparent 24%, 
+          rgba(105, 105, 105, .2) 25%, 
+          rgba(105, 105, 105, .2) 26%, transparent 27%, transparent 74%, 
+          rgba(105, 105, 105, .2) 75%, 
+          rgba(105, 105, 105, .2) 76%, transparent 77%, transparent);
+      background-size: 30px 30px;
+      z-index: -1;
+      animation: loadingGridMove 20s linear infinite;
+    }
+
+    @keyframes loadingGridMove {
+      0% { background-position: 0 0; }
+      100% { background-position: 30px 30px; }
+    }
+
+    .loading-glitch {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      mix-blend-mode: overlay;
+      opacity: 0.1;
+      z-index: -1;
+      animation: glitchEffect 0.5s infinite;
+    }
+
+    @keyframes glitchEffect {
+      0% { 
+        background-position: 0 0;
+        filter: hue-rotate(0deg);
+      }
+      2% { 
+        background-position: -3px 0;
+        filter: hue-rotate(90deg);
+      }
+      4% { 
+        background-position: 3px 0;
+        filter: hue-rotate(180deg);
+      }
+      6% { 
+        background-position: 0 0;
+        filter: hue-rotate(0deg);
+      }
+      100% { 
+        background-position: 0 0;
+        filter: hue-rotate(0deg);
+      }
+    }
+
+    #loading-screen h1 {
+      margin-bottom: 30px;
+      font-size: 3.5em;
+      letter-spacing: 8px;
+      text-shadow: 
+        0 0 10px var(--ancient-glow),
+        0 0 20px var(--ancient-glow),
+        0 0 30px var(--digital-pulse);
+      animation: titlePulse 4s infinite alternate;
+      position: relative;
+    }
+
+    @keyframes titlePulse {
+      0% { 
+        text-shadow: 0 0 10px var(--ancient-glow), 0 0 20px var(--ancient-glow); 
+        transform: scale(0.98);
+      }
+      100% { 
+        text-shadow: 0 0 15px var(--ancient-glow), 0 0 30px var(--digital-pulse), 0 0 40px var(--digital-pulse); 
+        transform: scale(1.02);
+      }
+    }
+
+    #loading-bar-container {
+      width: 300px;
+      height: 20px;
+      border: 2px solid var(--ghost-white);
+      padding: 2px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #loading-bar-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transform: translateX(-100%);
+      animation: loadingShimmer 2s infinite;
+    }
+
+    @keyframes loadingShimmer {
+      100% { transform: translateX(100%); }
+    }
+
+    #loading-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--night-rain), var(--ancient-glow), var(--sesh-purple));
+      background-size: 200% 100%;
+      animation: loadingGradient 3s linear infinite;
+      transition: width 3s ease-in-out;
+      position: relative;
+    }
+
+    @keyframes loadingGradient {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    #loading-text {
+      margin-top: 15px;
+      font-family: 'Courier New', monospace;
+      letter-spacing: 1px;
+      opacity: 0.8;
+      position: relative;
+    }
+
+    #loading-text::after {
+      content: '|';
+      animation: cursorBlink 1s infinite;
+    }
+
+    @keyframes cursorBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    #ascii-art {
+      margin-top: 40px;
+      font-family: monospace;
+      white-space: pre;
+      color: var(--ghost-white);
+      text-shadow: 0 0 5px var(--ancient-glow);
+      font-size: 10px;
+      transform: perspective(400px) rotateX(10deg);
+      animation: asciiFloat 6s ease-in-out infinite;
+    }
+
+    @keyframes asciiFloat {
+      0%, 100% { transform: perspective(400px) rotateX(10deg) translateY(0); }
+      50% { transform: perspective(400px) rotateX(10deg) translateY(-10px); }
+    }
+
+    /* COLLAPSIBLE SIDEBAR NAVIGATION - the portal to fragmented memories */
+    #sidebar-toggle {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      width: 40px;
+      height: 40px;
+      background: var(--win98-border);
+      border: 2px solid;
+      border-color: var(--win98-highlight) var(--win98-shadow) var(--win98-shadow) var(--win98-highlight);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      z-index: 1000;
+      transition: all 0.3s;
+    }
+
+    #sidebar-toggle:hover {
+      background: var(--win98-highlight);
+    }
+
+    #sidebar-toggle::before {
+      content: '≡';
+      font-size: 24px;
+      color: #000080;
+    }
+
+    #popup-sidebar {
+      position: fixed;
+      top: 0;
+      left: -250px;
+      width: 250px;
+      height: 100%;
+      background: var(--win98-border);
+      border-right: 2px solid var(--win98-shadow);
+      z-index: 999;
+      transition: left 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      padding-top: 70px;
+      overflow-y: auto;
+      box-shadow: 5px 0 15px rgba(0,0,0,0.3);
+    }
+
+    #popup-sidebar.active {
+      left: 0;
+    }
+
+    .sidebar-section {
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar-title {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: white;
+      padding: 5px 10px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .nav-button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 5px;
+      background: var(--win98-border);
+      border-top: 2px solid var(--win98-highlight);
+      border-left: 2px solid var(--win98-highlight);
+      border-right: 2px solid var(--win98-shadow);
+      border-bottom: 2px solid var(--win98-shadow);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nav-button:active {
+      border-top: 2px solid var(--win98-shadow);
+      border-left: 2px solid var(--win98-shadow);
+      border-right: 2px solid var(--win98-highlight);
+      border-bottom: 2px solid var(--win98-highlight);
+    }
+
+    .nav-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.5s;
+    }
+
+    .nav-button:hover::before {
+      left: 100%;
+    }
+
+    .nav-button-icon {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      margin-right: 8px;
+      vertical-align: middle;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    .home-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M8,1 L1,8 L3,8 L3,15 L7,15 L7,11 L9,11 L9,15 L13,15 L13,8 L15,8 Z" fill="%23000080"/></svg>');
+    }
+
+    .journal-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M4,2 L12,2 L12,14 L4,14 Z M6,4 L10,4 M6,6 L10,6 M6,8 L10,8 M6,10 L10,10" stroke="%23000080" fill="none" stroke-width="1"/></svg>');
+    }
+
+    .gallery-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M2,3 L14,3 L14,13 L2,13 Z M5,6 L5,6 A1,1 0 1,0 7,6 A1,1 0 1,0 5,6 M4,12 L12,12 L10,8 L8,10 L6,8 Z" fill="%23000080"/></svg>');
+    }
+
+    .thoughts-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M8,1 C4.5,1 2,3 2,6 C2,8 3,9.5 4,10 C4,10 4,12 2,13 C5,14 7,12 7,12 C7.5,12 8,12 8,12 C11.5,12 14,10 14,7 C14,4 11.5,1 8,1 Z" stroke="%23000080" fill="none" stroke-width="1"/></svg>');
+    }
+
+    .guestbook-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M4,2 L12,2 L12,14 L4,14 Z M6,5 L10,5 M6,7 L10,7 M6,9 L8,9" stroke="%23000080" fill="none" stroke-width="1"/><path d="M12,4 L14,4 L14,16 L6,16 L6,14" stroke="%23000080" fill="none" stroke-width="1"/></svg>');
+    }
+
+    .settings-icon {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M8,3 L8,5 M8,11 L8,13 M13,8 L11,8 M5,8 L3,8 M11.5,4.5 L10,6 M6,10 L4.5,11.5 M11.5,11.5 L10,10 M6,6 L4.5,4.5" stroke="%23000080" stroke-width="1"/><circle cx="8" cy="8" r="2" stroke="%23000080" fill="none" stroke-width="1"/></svg>');
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      display: none; /* Hidden until loading is complete */
+      padding: 0 20px;
+      position: relative;
+    }
+
+    /* HEADER - gatekeeper of the digital realm */
+    header {
+      text-align: center;
+      padding: 30px 0;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-backdrop {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(34,34,34,0.7)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100"><rect width="200" height="100" fill="none" stroke="%23696969" stroke-width="2"/><path d="M0,50 L200,50" stroke="%23696969" stroke-width="1" stroke-dasharray="5,5"/><path d="M100,0 L100,100" stroke="%23696969" stroke-width="1" stroke-dasharray="5,5"/></svg>');
+      border-bottom: 2px solid var(--ash-gray);
+      z-index: -1;
+    }
+
+    .header-glitch {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      z-index: 1;
+      animation: headerGlitch 10s infinite;
+    }
+
+    @keyframes headerGlitch {
+      0%, 100% { opacity: 0; }
+      49.9% { opacity: 0; }
+      50% { opacity: 0.1; }
+      50.1% { opacity: 0; }
+      50.9% { opacity: 0; }
+      51% { opacity: 0.1; }
+      51.1% { opacity: 0; }
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      margin: 0;
+      color: var(--ghost-white);
+      text-shadow: 0 0 10px var(--ancient-glow);
+      letter-spacing: 10px;
+      position: relative;
+      animation: titleHover 8s ease-in-out infinite;
+    }
+
+    @keyframes titleHover {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    header p {
+      font-style: italic;
+      color: var(--faded-memory);
+      margin-top: 10px;
+      font-size: 1.2em;
+      letter-spacing: 2px;
+    }
+
+    /* FLOATING IMAGES - fragments of forgotten memories */
+    .floating-image {
+      position: absolute;
+      animation: float 8s infinite ease-in-out;
+      opacity: 0.6;
+      z-index: 1;
+      filter: grayscale(70%);
+      mix-blend-mode: luminosity;
+    }
+
+    .floating-image:nth-child(1) {
+      top: 20%;
+      left: 10%;
+      animation-delay: 0s;
+      width: 50px;
+      height: 50px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50"><circle cx="25" cy="25" r="20" fill="none" stroke="%23a9a9a9" stroke-width="2"/><path d="M15,25 L35,25 M25,15 L25,35" stroke="%23a9a9a9" stroke-width="2"/></svg>');
+    }
+
+    .floating-image:nth-child(2) {
+      top: 30%;
+      right: 15%;
+      animation-delay: 1s;
+      width: 40px;
+      height: 40px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><polygon points="20,5 5,35 35,35" fill="none" stroke="%23a9a9a9" stroke-width="2"/></svg>');
+    }
+
+    .floating-image:nth-child(3) {
+      bottom: 20%;
+      left: 20%;
+      animation-delay: 2s;
+      width: 45px;
+      height: 45px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45"><rect x="10" y="10" width="25" height="25" fill="none" stroke="%23a9a9a9" stroke-width="2" transform="rotate(45, 22.5, 22.5)"/></svg>');
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(5deg); }
+    }
+
+    /* NAVIGATION - pathways through the void */
+    nav {
+      background: var(--win98-border);
+      border-top: 2px solid var(--win98-highlight);
+      border-left: 2px solid var(--win98-highlight);
+      border-right: 2px solid var(--win98-shadow);
+      border-bottom: 2px solid var(--win98-shadow);
+      padding: 5px;
+      margin-bottom: 20px;
+    }
+
+    nav ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      margin: 0 15px;
+      position: relative;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      padding: 5px 10px;
+      font-weight: bold;
+      display: inline-block;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--ancient-glow);
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 1px;
+      bottom: 0;
+      left: 0;
+      background-color: var(--ancient-glow);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+
+    nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* MAIN CONTENT LAYOUT */
+    .content-wrapper {
+      display: flex;
+      margin-top: 20px;
+    }
+
+    /* SIDEBAR - the memory bank */
+    .sidebar {
+      width: 250px;
+      margin-right: 20px;
+    }
+
+    /* MAIN CONTENT - where fragments coalesce */
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .content-column {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    /* WIDGETS & BOXES - containers of digital artifacts */
+    .widget {
+      margin-bottom: 15px;
+    }
+
+    /* PROFILE WIDGET */
+    .profile-widget .win98-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .profile-image {
+      width: 100px;
+      height: 100px;
+      background-color: var(--void-dark);
+      border: 1px solid var(--win98-shadow);
+      margin-bottom: 10px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23222"/><circle cx="50" cy="40" r="20" fill="none" stroke="%23a9a9a9" stroke-width="2"/><path d="M30,85 Q50,60 70,85" stroke="%23a9a9a9" stroke-width="2" fill="none"/></svg>');
+      position: relative;
+      overflow: hidden;
+    }
+
+    .profile-image::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(0deg, transparent, rgba(255,255,255,0.1), transparent);
+      transform: rotate(45deg);
+      animation: profileShimmer 10s linear infinite;
+    }
+
+    @keyframes profileShimmer {
+      0% { transform: rotate(45deg) translateY(100%); }
+      100% { transform: rotate(45deg) translateY(-100%); }
+    }
+
+    /* VISITOR COUNTER */
+    .visitor-counter {
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding: 5px;
+      background-color: black;
+      color: var(--ghost-white);
+      border: 1px inset var(--win98-shadow);
+    }
+
+    .digit {
+      display: inline-block;
+      width: 20px;
+      padding: 2px;
+      background-color: var(--void-dark);
+      border: 1px inset var(--win98-shadow);
+      margin: 1px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .digit::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: rgba(123, 104, 238, 0.4);
+      animation: digitGlow 4s infinite alternate;
+    }
+
+    @keyframes digitGlow {
+      0% { opacity: 0.2; }
+      100% { opacity: 0.7; }
+    }
+
+    /* COUNTDOWN WIDGET */
+    .countdown {
+      text-align: center;
+    }
+
+    .countdown .win98-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .countdown-timer {
+      font-family: 'Courier New', monospace;
+      letter-spacing: 2px;
+      margin: 10px 0;
+      color: var(--glowing-edge);
+      text-shadow: 0 0 5px var(--glowing-edge);
+      position: relative;
+    }
+
+    .countdown-timer::before {
+      content: '';
+      position: absolute;
+      top: -5px;
+      left: -5px;
+      right: -5px;
+      bottom: -5px;
+      background: radial-gradient(circle at center, rgba(50, 205, 50, 0.2) 0%, transparent 70%);
+      animation: timerPulse 2s infinite;
+      pointer-events: none;
+    }
+
+    @keyframes timerPulse {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 0.2; }
+    }
+
+    .countdown-label {
+      font-size: 0.8em;
+      opacity: 0.7;
+    }
+
+    /* QUOTES WIDGET */
+    .quote {
+      font-style: italic;
+      padding: 15px;
+      margin: 5px 0;
+      border-left: 3px solid var(--ancient-glow);
+      position: relative;
+      background: rgba(0,0,0,0.05);
+    }
+
+    .quote::before {
+      content: """;
+      position: absolute;
+      top: 5px;
+      left: 5px;
+      font-size: 2em;
+      color: rgba(123, 104, 238, 0.2);
+    }
+
+    .quote-author {
+      text-align: right;
+      font-size: 0.8em;
+      opacity: 0.8;
+      margin-top: 5px;
+    }
+
+    /* GLOWING TEXT EFFECT */
+    .glow-text {
+      color: var(--ghost-white);
+      text-shadow: 0 0 5px var(--ancient-glow);
+      animation: pulse 4s infinite alternate;
+    }
+
+    @keyframes pulse {
+      0% { text-shadow: 0 0 5px var(--ancient-glow); }
+      100% { text-shadow: 0 0 15px var(--ancient-glow), 0 0 20px var(--glowing-edge); }
+    }
+
+    /* ENHANCED 3D ANIMATED STRUCTURES - digital dreams made manifest */
+    .animated-structure {
+      height: 200px;
+      margin: 15px 0;
+      position: relative;
+      overflow: hidden;
+      background-color: var(--void-dark);
+      border: 1px solid var(--ash-gray);
+      perspective: 800px;
+    }
+
+    .structure-type-1 .grid-lines {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: linear-gradient(0deg, transparent 24%, 
+                          rgba(105, 105, 105, .3) 25%, 
+                          rgba(105, 105, 105, .3) 26%, 
+                          transparent 27%, transparent 74%, 
+                          rgba(105, 105, 105, .3) 75%, 
+                          rgba(105, 105, 105, .3) 76%, transparent 77%, transparent),
+                        linear-gradient(90deg, transparent 24%, 
+                          rgba(105, 105, 105, .3) 25%, 
+                          rgba(105, 105, 105, .3) 26%, 
+                          transparent 27%, transparent 74%, 
+                          rgba(105, 105, 105, .3) 75%, 
+                          rgba(105, 105, 105, .3) 76%, transparent 77%, transparent);
+      background-size: 50px 50px;
+      animation: gridMove 20s linear infinite;
+    }
+
+    @keyframes gridMove {
+      0% { background-position: 0 0; }
+      100% { background-position: 50px 50px; }
+    }
+
+    .structure-type-1 .structure-elements {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transform-style: preserve-3d;
+    }
+
+    .structure-type-1 .structure-element {
+      position: absolute;
+      border: 1px solid var(--ancient-glow);
+      opacity: 0.6;
+      transform-style: preserve-3d;
+      animation: spin 20s linear infinite;
+    }
+
+    .structure-type-1 .structure-element:nth-child(1) {
+      width: 80px;
+      height: 80px;
+      animation-duration: 20s;
+    }
+
+    .structure-type-1 .structure-element:nth-child(2) {
+      width: 120px;
+      height: 120px;
+      border-color: var(--glowing-edge);
+      animation-duration: 25s;
+      animation-direction: reverse;
+    }
+
+    .structure-type-1 .structure-element:nth-child(3) {
+      width: 40px;
+      height: 40px;
+      border-color: var(--ash-gray);
+      animation-duration: 15s;
+    }
+
+    /* Structure Type 2 - Orbital System */
+    .structure-type-2 {
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    .structure-type-2 .planet-system {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transform-style: preserve-3d;
+    }
+
+    .structure-type-2 .center {
+      width: 30px;
+      height: 30px;
+      background: radial-gradient(circle at 40% 40%, var(--memory-pink), var(--night-rain));
+      border-radius: 50%;
+      position: relative;
+      box-shadow: 0 0 15px var(--night-rain);
+    }
+
+    .structure-type-2 .orbit {
+      position: absolute;
+      border: 1px dashed rgba(255,255,255,0.2);
+      border-radius: 50%;
+      animation: orbitRotate linear infinite;
+    }
+
+    .structure-type-2 .orbit:nth-child(2) {
+      width: 100px;
+      height: 100px;
+      animation-duration: 10s;
+    }
+
+    .structure-type-2 .orbit:nth-child(3) {
+      width: 160px;
+      height: 160px;
+      animation-duration: 20s;
+    }
+
+    .structure-type-2 .orbit:nth-child(4) {
+      width: 220px;
+      height: 220px;
+      animation-duration: 30s;
+    }
+
+    .structure-type-2 .satellite {
+      position: absolute;
+      width: 15px;
+      height: 15px;
+      background: var(--pastel-gloom);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--ancient-glow);
+    }
+
+    .structure-type-2 .orbit:nth-child(2) .satellite {
+      top: -7.5px;
+    }
+
+    .structure-type-2 .orbit:nth-child(3) .satellite {
+      top: -7.5px;
+      background: var(--memory-pink);
+    }
+
+    .structure-type-2 .orbit:nth-child(4) .satellite {
+      top: -7.5px;
+      background: var(--sesh-purple);
+    }
+
+    @keyframes orbitRotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Structure Type 3 - Cubic Grid */
+    .structure-type-3 {
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    .structure-type-3 .cube-perspective {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      perspective: 800px;
+    }
+
+    .structure-type-3 .cube-container {
+      width: 120px;
+      height: 120px;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: cubeSpin 20s infinite linear;
+    }
+
+    .structure-type-3 .cube {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      transform-style: preserve-3d;
+    }
+
+    .structure-type-3 .cube-face {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(123, 104, 238, 0.1);
+      border: 1px solid var(--ancient-glow);
+      backface-visibility: visible;
+    }
+
+    .structure-type-3 .cube-face:nth-child(1) { 
+      transform: translateZ(20px); 
+    }
+    .structure-type-3 .cube-face:nth-child(2) { 
+      transform: rotateY(180deg) translateZ(20px); 
+    }
+    .structure-type-3 .cube-face:nth-child(3) { 
+      transform: rotateY(90deg) translateZ(20px); 
+    }
+    .structure-type-3 .cube-face:nth-child(4) { 
+      transform: rotateY(-90deg) translateZ(20px); 
+    }
+    .structure-type-3 .cube-face:nth-child(5) { 
+      transform: rotateX(90deg) translateZ(20px); 
+    }
+    .structure-type-3 .cube-face:nth-child(6) { 
+      transform: rotateX(-90deg) translateZ(20px); 
+    }
+
+    .structure-type-3 .cube:nth-child(1) {
+      transform: translateX(-40px) translateY(-40px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(2) {
+      transform: translateX(0px) translateY(-40px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(3) {
+      transform: translateX(40px) translateY(-40px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(4) {
+      transform: translateX(-40px) translateY(0px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(5) {
+      transform: translateX(0px) translateY(0px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(6) {
+      transform: translateX(40px) translateY(0px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(7) {
+      transform: translateX(-40px) translateY(40px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(8) {
+      transform: translateX(0px) translateY(40px) translateZ(-40px);
+    }
+    .structure-type-3 .cube:nth-child(9) {
+      transform: translateX(40px) translateY(40px) translateZ(-40px);
+    }
+
+    @keyframes cubeSpin {
+      0% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+      100% { transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg); }
+    }
+
+    /* Structure Control Panels */
+    .structure-controls {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+      margin-top: 5px;
+    }
+
+    .structure-button {
+      padding: 2px 5px;
+      background-color: var(--win98-border);
+      border-top: 1px solid var(--win98-highlight);
+      border-left: 1px solid var(--win98-highlight);
+      border-right: 1px solid var(--win98-shadow);
+      border-bottom: 1px solid var(--win98-shadow);
+      font-size: 0.8em;
+      cursor: pointer;
+    }
+
+    .structure-button:active {
+      border-top: 1px solid var(--win98-shadow);
+      border-left: 1px solid var(--win98-shadow);
+      border-right: 1px solid var(--win98-highlight);
+      border-bottom: 1px solid var(--win98-highlight);
+    }
+
+    /* TABBED CONTENT */
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--win98-shadow);
+    }
+
+    .tab {
+      padding: 5px 10px;
+      margin-right: 5px;
+      cursor: pointer;
+      background-color: var(--win98-border);
+      border: 1px solid var(--win98-shadow);
+      border-bottom: none;
+      position: relative;
+      top: 1px;
+      transition: all 0.3s;
+    }
+
+    .tab.active {
+      background-color: var(--win98-highlight);
+      border-bottom: 1px solid var(--win98-highlight);
+    }
+
+    .tab:hover:not(.active) {
+      background-color: #e5e5e5;
+    }
+
+    .tab-content {
+      display: none;
+      padding: 10px;
+      background-color: var(--win98-highlight);
+      border: 1px solid var(--win98-shadow);
+      border-top: none;
+    }
+
+    .tab-content.active {
+      display: block;
+      animation: fadeContent 0.5s ease;
+    }
+
+    @keyframes fadeContent {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* SCROLL BOX */
+    .scroll-box {
+      height: 150px;
+      overflow-y: auto;
+      padding: 10px;
+      background-color: var(--void-dark);
+      border: 1px inset var(--win98-shadow);
+      color: var(--ghost-white);
+      margin: 10px 0;
+      scrollbar-width: thin;
+      scrollbar-color: var(--win98-shadow) var(--void-dark);
+    }
+
+    .scroll-box::-webkit-scrollbar {
+      width: 12px;
+    }
+
+    .scroll-box::-webkit-scrollbar-track {
+      background: var(--void-dark);
+    }
+
+    .scroll-box::-webkit-scrollbar-thumb {
+      background-color: var(--win98-shadow);
+      border: 1px solid var(--win98-highlight);
+    }
+
+    /* IMAGE GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 10px 0;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      height: 100px;
+      background-color: var(--void-dark);
+      border: 1px solid var(--ash-gray);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      z-index: 5;
+      box-shadow: 0 0 15px var(--ancient-glow);
+    }
+
+    .gallery-item img, .gallery-item svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(80%);
+      transition: filter 0.3s, transform 0.5s;
+    }
+
+    .gallery-item:hover img, .gallery-item:hover svg {
+      filter: grayscale(0%);
+      transform: scale(1.1);
+    }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, transparent 0%, rgba(123, 104, 238, 0.2) 100%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      pointer-events: none;
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    /* GUESTBOOK */
+    .guestbook form {
+      margin: 10px 0;
+    }
+
+    .guestbook input, .guestbook textarea {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 5px;
+      background-color: var(--void-dark);
+      color: var(--ghost-white);
+      border: 1px inset var(--win98-shadow);
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .guestbook input:focus, .guestbook textarea:focus {
+      border-color: var(--ancient-glow);
+      box-shadow: 0 0 5px var(--ancient-glow);
+      outline: none;
+    }
+
+    .guestbook button {
+      padding: 3px 10px;
+      background-color: var(--win98-border);
+      border-top: 2px solid var(--win98-highlight);
+      border-left: 2px solid var(--win98-highlight);
+      border-right: 2px solid var(--win98-shadow);
+      border-bottom: 2px solid var(--win98-shadow);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .guestbook button:active {
+      border-top: 2px solid var(--win98-shadow);
+      border-left: 2px solid var(--win98-shadow);
+      border-right: 2px solid var(--win98-highlight);
+      border-bottom: 2px solid var(--win98-highlight);
+    }
+
+    /* MEDIA QUERIES FOR RESPONSIVENESS */
+    @media (max-width: 768px) {
+      .content-wrapper {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      #popup-sidebar {
+        width: 200px;
+        left: -200px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .content-column {
+        min-width: 100%;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav li {
+        margin: 5px 0;
+      }
+
+      header h1 {
+        font-size: 2.5em;
+      }
+    }
+
+    /* Animation for spinning elements */
+    @keyframes spin {
+      0% { transform: rotateY(0deg) rotateX(0deg); }
+      100% { transform: rotateY(360deg) rotateX(180deg); }
+    }
+  </style>
+</head>
+<body>
+  <!-- ANIMATED BACKGROUND -->
+  <div class="animated-background">
+    <div class="matrix-rain" id="matrix-canvas"></div>
+    <div class="noise-overlay"></div>
+    <div class="grid-backdrop"></div>
+    <div class="floating-particles" id="particle-container"></div>
+  </div>
+
+  <!-- COLLAPSIBLE SIDEBAR NAVIGATION -->
+  <div id="sidebar-toggle"></div>
+  <div id="popup-sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-title">Navigation Terminal</div>
+      <button class="nav-button" data-target="home">
+        <span class="nav-button-icon home-icon"></span>Terminal Home
+      </button>
+      <button class="nav-button" data-target="journal">
+        <span class="nav-button-icon journal-icon"></span>Digital Journal
+      </button>
+      <button class="nav-button" data-target="gallery">
+        <span class="nav-button-icon gallery-icon"></span>Ashen Visions
+      </button>
+      <button class="nav-button" data-target="thoughts">
+        <span class="nav-button-icon thoughts-icon"></span>Memory Fragments
+      </button>
+      <button class="nav-button" data-target="guestbook">
+        <span class="nav-button-icon guestbook-icon"></span>Visitor Traces
+      </button>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-title">Void Settings</div>
+      <button class="nav-button" id="toggle-theme">
+        <span class="nav-button-icon settings-icon"></span>Toggle Aesthetic
+      </button>
+      <button class="nav-button" id="toggle-sound">
+        <span class="nav-button-icon settings-icon"></span>Toggle Ambient
+      </button>
+      <button class="nav-button" id="enter-fullscreen">
+        <span class="nav-button-icon settings-icon"></span>Expand Void
+      </button>
+    </div>
+  </div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="loading-background"></div>
+    <div class="loading-grid"></div>
+    <div class="loading-glitch"></div>
+    <h1>VoidRane</h1>
+    <div id="loading-bar-container">
+      <div id="loading-bar"></div>
+    </div>
+    <div id="loading-text">Initializing void protocols...</div>
+    <div id="ascii-art">
+      ▒█▀▀█ █▀▀█ █▀▀ █▀▀ █▀▀ █▀▀▄ █▀▀▄ ░▀░ █▀▀▄ █▀▀▀ 　 ▀▀█▀▀ █░░█ █▀▀ 　 █▀▀█ █▀▀ █░░█ 
+      ▒█▀▀▄ █▄▄█ █░░ █▀▀ ▀▀█ █░░█ █░░█ ▀█▀ █░░█ █░▀█ 　 ░░█░░ █▀▀█ █▀▀ 　 █▄▄█ ▀▀█ █▀▀█ 
+      ▒█▄▄█ ▀░░▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀░░▀ ▀▀▀░ ▀▀▀ ▀░░▀ ▀▀▀▀ 　 ░░▀░░ ▀░░▀ ▀▀▀ 　 ▀░░▀ ▀▀▀ ▀░░▀
+    </div>
+  </div>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+    <!-- HEADER WITH FLOATING IMAGES -->
+    <header>
+      <div class="header-backdrop"></div>
+      <div class="header-glitch"></div>
+      <div class="floating-image"></div>
+      <div class="floating-image"></div>
+      <div class="floating-image"></div>
+      <h1>VoidRane</h1>
+      <p>Dwelling in Digital Ash</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link" data-target="home">Home</a></li>
+        <li><a href="#journal" class="nav-link" data-target="journal">Journal</a></li>
+        <li><a href="#gallery" class="nav-link" data-target="gallery">Gallery</a></li>
+        <li><a href="#thoughts" class="nav-link" data-target="thoughts">Thoughts</a></li>
+        <li><a href="#guestbook" class="nav-link" data-target="guestbook">Guestbook</a></li>
+      </ul>
+    </nav>
+
+    <!-- CONTENT AREA -->
+    <div class="content-wrapper">
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <!-- PROFILE WIDGET -->
+        <div class="profile-widget win98-window">
+          <div class="win98-title">
+            <span>Entity Profile</span>
+            <div class="close">×</div>
+          </div>
+          <div class="win98-content">
+            <div class="profile-image"></div>
+            <h3>VoidRane</h3>
+            <p>Harbinger of ashen dreams</p>
+            <p>Status: <span class="glow-text">wandering</span></p>
+          </div>
+        </div>
+
+        <!-- VISITOR COUNTER -->
+        <div class="visitor-counter win98-window">
+          <div class="win98-title">
+            <span>Souls Encountered</span>
+            <div class="close">×</div>
+          </div>
+          <div class="win98-content">
+            <div>
+              <span class="digit">0</span>
+              <span class="digit">0</span>
+              <span class="digit">0</span>
+              <span class="digit">4</span>
+              <span class="digit">2</span>
+              <span class="digit">1</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- COUNTDOWN WIDGET -->
+        <div class="countdown win98-window">
+          <div class="win98-title">
+            <span>Time Until Void</span>
+            <div class="close">×</div>
+          </div>
+          <div class="win98-content">
+            <div class="countdown-timer">00:00:00:00</div>
+            <div class="countdown-label">days:hours:minutes:seconds</div>
+          </div>
+        </div>
+
+        <!-- MOOD TRACKER -->
+        <div class="mood-tracker win98-window">
+          <div class="win98-title">
+            <span>Mood Fragments</span>
+            <div class="close">×</div>
+          </div>
+          <div class="win98-content">
+            <div class="mood-grid">
+              <!-- 28 mood day blocks with different background colors -->
+              <div class="mood-day" style="background-color: #4A6EB0;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #4A6EB0;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #4A6EB0;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+              <div class="mood-day" style="background-color: #4682B4;"></div>
+              <div class="mood-day" style="background-color: #708090;"></div>
+              <div class="mood-day" style="background-color: #2F4F4F;"></div>
+            </div>
+            <div class="mood-legend">
+              <span><span class="mood-color" style="background-color: #4682B4;"></span>Melancholy</span>
+              <span><span class="mood-color" style="background-color: #4A6EB0;"></span>Dreamy</span>
+              <span><span class="mood-color" style="background-color: #708090;"></span>Empty</span>
+              <span><span class="mood-color" style="background-color: #2F4F4F;"></span>Void</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUOTES WIDGET -->
+        <div class="quotes win98-window">
+          <div class="win98-title">
+            <span>Void Whispers</span>
+            <div class="close">×</div>
+          </div>
+          <div class="win98-content">
+            <div class="quote">
+              "I have become the still point in a turning world, where the dance of shadows meets the edge of light."
+              <div class="quote-author">- Unknown</div>
+            </div>
+            <div class="quote">
+              "In the gray places between dreams, I find fragments of a forgotten self."
+              <div class="quote-author">- Ashen Journals</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT AREA -->
+      <div class="main-content">
+        <!-- FIRST COLUMN -->
+        <div class="content-column">
+          <!-- MAIN INTRO -->
+          <div class="intro win98-window" id="home">
+            <div class="win98-title">
+              <span>Terminal://voidrane.exe</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <p class="glow-text">// Welcome, wanderer</p>
+              <p>You've stumbled upon the digital remnants of what once was. Here in this ashen corner of cyberspace, I collect fragments of melancholy and process the static between thoughts.</p>
+              <p>The void is not empty—it's filled with the quiet hum of forgotten data and the echo of deleted dreams.</p>
+              
+              <!-- Enhanced Structure Type 1 with controls -->
+              <div class="animated-structure structure-type-1">
+                <div class="grid-lines"></div>
+                <div class="structure-elements">
+                  <div class="structure-element"></div>
+                  <div class="structure-element"></div>
+                  <div class="structure-element"></div>
+                </div>
+              </div>
+              <div class="structure-controls">
+                <button class="structure-button" data-action="wireframe" data-target="structure-type-1">Wireframe</button>
+                <button class="structure-button" data-action="speed" data-target="structure-type-1">Modify Speed</button>
+                <button class="structure-button" data-action="rotation" data-target="structure-type-1">Alter Rotation</button>
+              </div>
+              
+              <p>Feel free to wander through these digital ruins. Leave traces of your passage in the guestbook or lose yourself in the gray reflections.</p>
+            </div>
+          </div>
+
+          <!-- TABBED CONTENT -->
+          <div class="tabbed-content win98-window" id="thoughts">
+            <div class="win98-title">
+              <span>Memory Fragments</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <div class="tabs">
+                <div class="tab active" data-tab="thoughts">Thoughts</div>
+                <div class="tab" data-tab="poetry">Poetry</div>
+                <div class="tab" data-tab="code">Code</div>
+              </div>
+              <div class="tab-content active" id="thoughts-content">
+                <p>The boundary between human consciousness and digital existence grows thinner each day. We upload pieces of ourselves into the void, hoping they'll be found by someone who understands.</p>
+                <p>Sometimes I wonder if memories are just corrupted data, waiting to be overwritten by newer, clearer versions of the past.</p>
+              </div>
+              <div class="tab-content" id="poetry-content">
+                <p>between the static<br>
+                whispers of forgotten code<br>
+                ash-colored dreams wait</p>
+                <hr>
+                <p>digital rainfall<br>
+                washes away pixel dreams<br>
+                leaving empty screens</p>
+              </div>
+              <div class="tab-content" id="code-content">
+                <pre>
+function memory_decay(thought) {
+  let half_life = Math.random() * 10;
+  let clarity = 1.0;
+  
+  return {
+    recall: function(time) {
+      clarity *= Math.exp(-time/half_life);
+      return thought * clarity;
+    },
+    fragment: function() {
+      return thought.split('')
+        .filter(() => Math.random() > 0.5)
+        .join('');
+    }
+  };
+}
+
+// Things I can't forget
+let her_smile = memory_decay("the way light caught in your eyes");
+                </pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- SCROLL BOX -->
+          <div class="journal win98-window" id="journal">
+            <div class="win98-title">
+              <span>Digital Journal</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <div class="scroll-box">
+                <p><strong>03.24.xx</strong> - The rain hasn't stopped for three days. The sound on the roof syncs perfectly with the hum of my computer fan. I'm beginning to think they're speaking to each other in a language I'll never understand.</p>
+                <p><strong>03.17.xx</strong> - Found an old folder of images today. Faces I don't recognize looking back at me. Were they once important? The metadata is corrupted.</p>
+                <p><strong>03.10.xx</strong> - Dreams are becoming more digital. Last night I was wandering through corridors of code, each room containing a memory I couldn't access without the proper permissions.</p>
+                <p><strong>03.03.xx</strong> - The boundary between myself and my digital footprint continues to blur. When I close my eyes, I see command lines scrolling.</p>
+                <p><strong>02.24.xx</strong> - Spent hours watching the cursor blink on an empty document. Sometimes the anticipation of words is more powerful than the words themselves.</p>
+                <p><strong>02.17.xx</strong> - The void speaks in static and white noise. I've started recording these sounds, slowing them down. Hidden in the interference are voices—or perhaps I'm just desperate to hear something familiar.</p>
+                <p><strong>02.10.xx</strong> - Created a program that generates poetry from my old journal entries. The results are disturbing in their accuracy. Have I always been this predictable?</p>
+                <p><strong>02.03.xx</strong> - Everything fades. Data corrupts. Memories fragment. Yet the void remains constant, a reliable emptiness to return to.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECOND COLUMN -->
+        <div class="content-column">
+          <!-- IMAGE GALLERY -->
+          <div class="gallery-widget win98-window" id="gallery">
+            <div class="win98-title">
+              <span>Ashen Visions</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <div class="gallery">
+                <!-- Using SVG placeholders for gallery images -->
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <circle cx="50" cy="50" r="30" fill="none" stroke="#696969" stroke-width="2"/>
+                    <line x1="30" y1="30" x2="70" y2="70" stroke="#696969" stroke-width="2"/>
+                    <line x1="70" y1="30" x2="30" y2="70" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <polygon points="20,80 50,20 80,80" fill="none" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <rect x="25" y="25" width="50" height="50" fill="none" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <line x1="20" y1="50" x2="80" y2="50" stroke="#696969" stroke-width="2"/>
+                    <line x1="50" y1="20" x2="50" y2="80" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <ellipse cx="50" cy="50" rx="40" ry="25" fill="none" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="gallery-item">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect width="100%" height="100%" fill="#222"/>
+                    <path d="M30,70 Q50,30 70,70" fill="none" stroke="#696969" stroke-width="2"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ENHANCED ANIMATED STRUCTURE TYPE 2 -->
+          <div class="data-structure win98-window">
+            <div class="win98-title">
+              <span>Orbital Memory System</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <div class="animated-structure structure-type-2">
+                <div class="planet-system">
+                  <div class="center"></div>
+                  <div class="orbit">
+                    <div class="satellite"></div>
+                  </div>
+                  <div class="orbit">
+                    <div class="satellite"></div>
+                  </div>
+                  <div class="orbit">
+                    <div class="satellite"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="structure-controls">
+                <button class="structure-button" data-action="speed" data-target="structure-type-2">Modify Speed</button>
+                <button class="structure-button" data-action="trails" data-target="structure-type-2">Toggle Trails</button>
+                <button class="structure-button" data-action="reverse" data-target="structure-type-2">Reverse Orbit</button>
+              </div>
+              <p>Thoughts orbit around core memories, their paths predetermined yet seemingly random. Each cycle reveals a different perspective.</p>
+            </div>
+          </div>
+
+          <!-- ENHANCED ANIMATED STRUCTURE TYPE 3 -->
+          <div class="cubic-void win98-window">
+            <div class="win98-title">
+              <span>Data Cubes</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <div class="animated-structure structure-type-3">
+                <div class="cube-perspective">
+                  <div class="cube-container">
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                    <div class="cube">
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                      <div class="cube-face"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="structure-controls">
+                <button class="structure-button" data-action="wireframe" data-target="structure-type-3">Wireframe</button>
+                <button class="structure-button" data-action="explode" data-target="structure-type-3">Deconstruct</button>
+                <button class="structure-button" data-action="spotlight" data-target="structure-type-3">Spotlight</button>
+              </div>
+              <p>Memory as a three-dimensional construct: each face reflects a different aspect of the same thought.</p>
+            </div>
+          </div>
+
+          <!-- GUESTBOOK -->
+          <div class="guestbook win98-window" id="guestbook">
+            <div class="win98-title">
+              <span>Guestbook</span>
+              <div class="close">×</div>
+            </div>
+            <div class="win98-content">
+              <form>
+                <input type="text" placeholder="Your name" required>
+                <textarea placeholder="Leave a trace..." rows="4" required></textarea>
+                <button type="submit">Submit</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="webring">
+      <a href="#">Previous</a>
+      <a href="#">Random</a>
+      <a href="#">Next</a>
+    </div>
+    <p>© 2023 VoidRane. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // JavaScript for handling the loading screen
+    window.addEventListener('load', function() {
+      const loadingScreen = document.getElementById('loading-screen');
+      const container = document.querySelector('.container');
+      const loadingBar = document.getElementById('loading-bar');
+
+      // Simulate loading progress
+      let width = 0;
+      const interval = setInterval(function() {
+        if (width >= 100) {
+          clearInterval(interval);
+          loadingScreen.style.opacity = '0';
+          setTimeout(() => {
+            loadingScreen.style.display = 'none';
+            container.style.display = 'block';
+          }, 500);
+        } else {
+          width++;
+          loadingBar.style.width = width + '%';
+        }
+      }, 30);
+    });
+
+    // JavaScript for handling the sidebar toggle
+    const sidebarToggle = document.getElementById('sidebar-toggle');
+    const popupSidebar = document.getElementById('popup-sidebar');
+
+    sidebarToggle.addEventListener('click', function() {
+      popupSidebar.classList.toggle('active');
+    });
+
+    // JavaScript for handling tabbed content
+    const tabs = document.querySelectorAll('.tab');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', function() {
+        const target = this.getAttribute('data-tab');
+        tabs.forEach(t => t.classList.remove('active'));
+        tabContents.forEach(tc => tc.classList.remove('active'));
+        this.classList.add('active');
+        document.getElementById(target + '-content').classList.add('active');
+      });
+    });
+
+    // JavaScript for handling structure controls
+    const structureButtons = document.querySelectorAll('.structure-button');
+
+    structureButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const action = this.getAttribute('data-action');
+        const target = this.getAttribute('data-target');
+        const structure = document.querySelector('.' + target);
+
+        switch (action) {
+          case 'wireframe':
+            structure.classList.toggle('wireframe');
+            break;
+          case 'speed':
+            // Modify animation speed
+            break;
+          case 'rotation':
+            // Alter rotation
+            break;
+          case 'trails':
+            // Toggle trails
+            break;
+          case 'reverse':
+            // Reverse orbit
+            break;
+          case 'explode':
+            // Deconstruct cubes
+            break;
+          case 'spotlight':
+            // Toggle spotlight
+            break;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
